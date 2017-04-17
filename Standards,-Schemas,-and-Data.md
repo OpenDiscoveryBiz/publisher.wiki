@@ -12,7 +12,7 @@ Here is a list of relevant existing standards, schemas, and data sources
 
 [Standard Products and Services Code (United Nations)](https://www.unspsc.org/)
 
-[Statistical Classification of Economic Activities in the European Community](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_NOM_DTL&StrNom=NACE_REV2&StrLanguageCode=EN&IntPcKey=&StrLayoutCode=HIERARCHIC)
+[Statistical Classification of Economic Activities in the European Community (NACE)](http://ec.europa.eu/eurostat/ramon/nomenclatures/index.cfm?TargetUrl=LST_NOM_DTL&StrNom=NACE_REV2&StrLanguageCode=EN&IntPcKey=&StrLayoutCode=HIERARCHIC)
 
 ## Data Sources
 [DK Company Data](http://datahub.virk.dk/dataset/system-til-system-adgang-til-cvr-data)
